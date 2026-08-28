@@ -1,0 +1,64 @@
+body {
+  background: url("http://img14.deviantart.net/f5b4/i/2016/301/9/3/decidueye__incineroar__primarina_starter_final_evo_by_logancure-dalrv0r.jpg");
+  padding: 0px;
+}
+
+h1 {
+  color: white;
+  family-font: verdana;
+}
+
+p {
+  color: white;
+  family-font: verdana;
+  font-size: 20px;
+  text-align: center;
+}
+td{  
+    padding: 30px;  
+    font-family: arial;  
+    font-size:10pt;  
+}  
+  
+#header{  
+    background-color:black;  
+    color:white;  
+}  
+  
+#primarina{  
+    background-color:#00ccff;  
+    color:black;      
+}  
+  
+#incin{  
+    background-color:#800000;  
+    color:black; 
+}
+
+#kmo{
+      background-color:#999966;
+        color:black;
+}
+
+#decid{
+      background-color:#00cc66;
+        color:black;
+}
+
+#kart{
+      background-color:#ff6600;
+      color:black;
+  
+}
+  
+  
+}
+
+h3{
+  color:white;
+  family-font:verdana;
+}
+h9{
+  color: white;
+  family-font:verdana;
+}
